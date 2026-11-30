@@ -246,9 +246,6 @@
     line-height:1.65;
     color:#7b6857;
   }
-  .colophon cite{font-style:italic}
-  .colophon__meta{display:inline-block;margin-top:2px}
-
   /* ---------- aviso si no hay datos ---------- */
   .fallback{
     width:min(100%,620px);
@@ -401,10 +398,7 @@
     <p class="hint">También puedes usar ← → o la barra espaciadora</p>
   </main>
 
-  <p class="colophon" id="colophon">
-    Texto extraído del PDF <cite>365 frases y citas</cite> (El baúl de los sueños).<br>
-    <span class="colophon__meta"><span id="totalLabel">378 citas</span> · sin frases añadidas.</span>
-  </p>
+  <p class="colophon" id="colophon"><span id="totalLabel">378</span> frases y citas, Fuente: El baúl de los sueños</p>
 
   <div class="fallback" id="fallback" role="alert" hidden>
     <strong>No se ha podido mostrar el texto del PDF</strong>
@@ -463,7 +457,7 @@
     }
 
     const total = FRASES.length;
-    if (totalLbl) totalLbl.textContent = total + " citas";
+    if (totalLbl) totalLbl.textContent = String(total);
     if (progress) progress.textContent = "1 de " + total;
 
     let bag = [];
