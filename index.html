@@ -237,9 +237,9 @@
     color:#8b7462;
   }
 
-  /* ---------- nota de fuente ---------- */
+  /* ---------- colofón ---------- */
   .colophon{
-    margin:24px auto 0;
+    margin:24px auto 30px;
     max-width:520px;
     text-align:center;
     font-size:.8rem;
@@ -248,28 +248,6 @@
   }
   .colophon cite{font-style:italic}
   .colophon__meta{display:inline-block;margin-top:2px}
-
-  .note{
-    margin:14px auto 30px;
-    max-width:520px;
-    font-size:.78rem;
-    line-height:1.6;
-    color:#7b6857;
-  }
-  .note summary{
-    width:max-content;
-    margin:0 auto;
-    cursor:pointer;
-    color:#8a6a3f;
-    font-weight:600;
-    letter-spacing:.02em;
-    list-style:none;
-  }
-  .note summary::-webkit-details-marker{display:none}
-  .note summary::after{content:" +";font-weight:700}
-  .note[open] summary::after{content:" −"}
-  .note summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
-  .note p{margin:10px auto 0;max-width:480px}
 
   /* ---------- aviso si no hay datos ---------- */
   .fallback{
@@ -427,16 +405,6 @@
     Texto extraído del PDF <cite>365 frases y citas</cite> (El baúl de los sueños).<br>
     <span class="colophon__meta"><span id="totalLabel">378 citas</span> · sin frases añadidas.</span>
   </p>
-
-  <details class="note">
-    <summary>Sobre la fuente</summary>
-    <p>
-      Las frases y sus autores se han tomado del texto del PDF adjunto. El documento
-      numera 365 frases, pero repite algunos números, por lo que la colección contiene
-      378 entradas. Cuando el autor o la fuente no aparece en el PDF, no se muestra
-      ninguno: no se ha completado ningún dato por cuenta propia.
-    </p>
-  </details>
 
   <div class="fallback" id="fallback" role="alert" hidden>
     <strong>No se ha podido mostrar el texto del PDF</strong>
