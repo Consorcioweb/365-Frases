@@ -19,7 +19,16 @@ Página web de una sola página que muestra una frase aleatoria de la colección
 - **En local:** descarga `index.html` y ábrelo con doble clic en cualquier navegador moderno.
   No necesita servidor, conexión ni archivos adicionales: la imagen va incrustada.
 
-Pulsa **«Mostrar otra frase»** o utiliza la **barra espaciadora** / **flecha derecha**.
+### Controles
+
+| Botón | Acción |
+| --- | --- |
+| **Anterior** | Vuelve a la frase mostrada anteriormente. |
+| **Siguiente** | Muestra otra frase al azar. |
+| **Copiar frase** | Copia la frase actual y su autor al portapapeles. |
+
+También se puede navegar con las **flechas ← →** y avanzar con la **barra espaciadora**.
+El botón **Anterior** se desactiva cuando no hay frases previas en el historial.
 
 ## Sobre las frases
 
